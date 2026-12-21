@@ -30,3 +30,4 @@ Python sebagai dasar pengembangan dan pengujian algoritma kendali robot.
 ## Author
 
 Agastya Ezaldi Rizky
+# RET502_Practice-3_Robot-Kinematics
