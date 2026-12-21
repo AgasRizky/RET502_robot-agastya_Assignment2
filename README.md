@@ -9,6 +9,14 @@ pada pengembangan proyek robotika.
 Proyek ini mengimplementasikan sistem kontrol PID sederhana menggunakan
 Python sebagai dasar pengembangan dan pengujian algoritma kendali robot.
 
+Implementasi mencakup kontrol Proportional, Integral, dan Derivative (PID),
+simulasi kecepatan motor, serta mekanisme Anti-Windup menggunakan
+Conditional Integration untuk mencegah akumulasi integral berlebihan
+ketika output mencapai batas saturasi.
+
+Proyek ini juga menerapkan unit testing menggunakan Python unittest
+dan Continuous Integration melalui GitHub Actions.
+
 ## Repository Structure
 
 - hardware/: Dokumentasi perangkat keras robot.
@@ -30,4 +38,4 @@ Python sebagai dasar pengembangan dan pengujian algoritma kendali robot.
 ## Author
 
 Agastya Ezaldi Rizky
-# RET502_Practice-3_Robot-Kinematics
+
